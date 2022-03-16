@@ -234,7 +234,7 @@ Click the Submit Button
 
 Fill out the form.
 
-Artist: You Artist Name
+Artist: Your Artist Name
 
 Transaction Hash: tx link showing you burned/destroyed Dank Meme Cash
 
