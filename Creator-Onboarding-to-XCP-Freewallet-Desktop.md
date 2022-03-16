@@ -45,16 +45,13 @@ https://robotlovecoffee.io/xcp/
 
 It will cost 0.5 XCP for your first Token, and I would recommend getting 2 XPC to start, so you have extra for later.
 
-
-## Buy From Dispenser:
-
 **Step 1:**
 
-Click on a dispenser link from [https://robotlovecoffee.io/xcp](https://robotlovecoffee.io/xcp)
+> Click on a dispenser link from [https://robotlovecoffee.io/xcp](https://robotlovecoffee.io/xcp)
 
 **Step 2:**
 
-Send BTC to the Dispenser address for the price displayed or multiples of the price for more.
+> Send BTC to the Dispenser address for the price displayed or multiples of the price for more.
 
 **For Example:**
 
