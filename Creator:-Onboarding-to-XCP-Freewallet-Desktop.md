@@ -216,11 +216,37 @@ NFT Media Asset:
 Your ASSET IMAGE can be a varying size if needed, 800×1120, 600×840, etc. Or MP4 via your JSON file that you created with EasyAsset
 
 
-**Fake Rares**
+## Fake Rares
 
 Directory is closed for submission at the moment.
 
 
-**Dank**
+## Dank
 
-You will need to burn a DANKMEMECASH card to be able to submit it to the Dank Directory. At the moment, this cost about USD 123 from the cheapest Dispenser. However, if you ask around, you might be able to get one for free. If not, just factor this as a promotional cost to have your work listed on the directory.
+
+**Step 1:**
+
+Got to https://dankdirectory.wordpress.com/
+
+Click the Submit Button
+
+**Step 2:**
+
+Fill out the form.
+
+Artist: You Artist Name
+
+Transaction Hash: tx link showing you burned/destroyed Dank Meme Cash
+
+Image Link: Link to the Listing page image that is 400×560
+
+Email: You contact email
+
+Asset Link: Link to xchain of the Token you created
+
+[Link to Walkthru Video](https://youtu.be/qEpHFn0Z2RQ)
+
+
+**Note**
+You will need to burn a DANKMEMECASH card to be able to submit it to the Dank Directory. At the moment, this cost about USD 100 from the cheapest Dispenser. However, if you ask around, you might be able to get one for free. If not, just factor this as a promotional cost to have your work listed on the directory.
+
