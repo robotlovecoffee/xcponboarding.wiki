@@ -28,9 +28,7 @@ Transfer BTC into this account. You will need to send BTC to your newly created 
 
 All transactions on CP have a small BTC tx fee (like eth gas).
 
-Link to Timestamp Video:
-
-[https://youtu.be/DSStSe8LOHo](https://youtu.be/DSStSe8LOHo)
+[Link to Timestamp Video](https://youtu.be/DSStSe8LOHo)
 
 
 ## Buy XCP from a Dispenser
@@ -69,9 +67,7 @@ You could send 0.00025890 BTC to get 1 XCP, or you could send 0.0005178 BTC, and
 
 A dispenser is like a vending machine; put BTC in and get what it is dispensing back. 
 
-Link to Timestamp Video:
-
-https://youtu.be/DSStSe8LOHo?t=132
+[Link to Timestamp Video](https://youtu.be/DSStSe8LOHo?t=132)
 
 
 ## Create Named Token
@@ -100,13 +96,9 @@ Fee: Can leave default; higher fee could make it mint faster.
 
 Select "Create Token"
 
-Link to Timestamp Video:
-
-https://youtu.be/DSStSe8LOHo?t=314
+[Link to Timestamp Video](https://youtu.be/DSStSe8LOHo?t=314)
 
  
-
-
 ## Upload Art to EasyAsset
 
 This step will upload your art asset files for your Token to Arweave. This step will make them permanently stored on a blockchain.
@@ -149,9 +141,7 @@ The process may take up to 30 seconds; click the button only once.
 
 When the form has been submitted, copy the JSON file path and have it handy for the next section, "Update Token Description"
 
-Link to Timestamp Video:
-
-https://youtu.be/DSStSe8LOHo?t=425
+[Link to Timestamp Video](https://youtu.be/DSStSe8LOHo?t=425)
 
 
 ## Update Token Description
@@ -172,9 +162,7 @@ Paste in the JSON link you got from EasyAsset in the description field.
 
 Click "Change Description"
 
-Link to Timestamp Video:
-
-https://youtu.be/DSStSe8LOHo?t=669
+[Link to Timestamp Video](https://youtu.be/DSStSe8LOHo?t=669)
 
 
 ## Increase Supply
@@ -208,9 +196,7 @@ Right-click the newly created Token and select "Lock *TOKENNAME* Supply". You ca
 
 Agree and click "Lock Token Supply" ** this is irreversible **
 
-Link to Timestamp Video:
-
-https://youtu.be/DSStSe8LOHo?t=859
+[Link to Timestamp Video](https://youtu.be/DSStSe8LOHo?t=859)
 
 
 ## Submit To Directories
