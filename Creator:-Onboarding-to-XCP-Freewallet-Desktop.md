@@ -213,7 +213,7 @@ Link to Timestamp Video:
 https://youtu.be/DSStSe8LOHo?t=859
 
 
-## Submit Directories
+## Submit To Directories
 
 Many creators will create cards hoping that they will be accepted to the Fake Rare Directory or the Dank Directory. If you are one of these, you will want to ensure your media assets are in the correct format for approval. By making one asset, you can submit to Fake Rares, and if not accepted, then try and see if Dank will accept.
 
@@ -230,11 +230,11 @@ NFT Media Asset:
 Your ASSET IMAGE can be a varying size if needed, 800×1120, 600×840, etc. Or MP4 via your JSON file that you created with EasyAsset
 
 
-## Fake Rares
+**Fake Rares**
 
 Directory is closed for submission at the moment.
 
 
-## Dank
+**Dank**
 
 You will need to burn a DANKMEMECASH card to be able to submit it to the Dank Directory. At the moment, this cost about USD 123 from the cheapest Dispenser. However, if you ask around, you might be able to get one for free. If not, just factor this as a promotional cost to have your work listed on the directory.
