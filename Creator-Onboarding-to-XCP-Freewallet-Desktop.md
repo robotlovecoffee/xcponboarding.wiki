@@ -9,22 +9,22 @@ At the bottom of each section you will see a link to a timestamped point of this
 If you have any questions or get stuck on a step, contact me via Twitter DM ([https://twitter.com/robotlovecoffee](https://twitter.com/robotlovecoffee)).
 
 
-# Create an XCP Wallet
+## Create an XCP Wallet
 
 Like an ETH wallet and addresses, you need the same for Counterparty (CP). Thankfully the process is straightforward.
 
 
-## Step 1:
+**Step 1:**
 
 Open the Freewallet App you have installed and select "Create New Wallet" leave Format as the default. 
 
 
-## Step 2:
+**Step 2:**
 
 Copy and securely store your 12-word passphrase. Do not share or store this anywhere online, as this passphrase will give anyone access to your account and funds/tokens. This one passphrase can be used for logging in to any CP wallet (rarepepe, freewallet, counterparty, etc.).
 
 
-## Step 3:
+**Step 3:**
 
 Transfer BTC into this account. You will need to send BTC to your newly created wallet. Click the QR code icon to see your wallet address and select "View Address". This will open a dialogue box, select “Copy” and then send BTC to this address from an on-ramp. For example using, Coinbase, or you can go to a dex and trade eth for BTC, for instance using [https://dex-trade.com](https://dex-trade.com/) .  You could start with $50 worth of BTC.
 
@@ -35,7 +35,7 @@ Link to Timestamp Video:
 [https://youtu.be/DSStSe8LOHo](https://youtu.be/DSStSe8LOHo)
 
 
-# Buy XCP from a Dispenser
+## Buy XCP from a Dispenser
 
 To Mint/Create Tokens on CP, you need to spend XCP (XCP is a token).
 
@@ -79,7 +79,7 @@ Link to Timestamp Video:
 https://youtu.be/DSStSe8LOHo?t=132
 
 
-# Create Named Token
+## Create Named Token
 
 **Step 1:**
 
@@ -112,7 +112,7 @@ https://youtu.be/DSStSe8LOHo?t=314
  
 
 
-# Upload Art to EasyAsset
+## Upload Art to EasyAsset
 
 This step will upload your art asset files for your Token to Arweave. This step will make them permanently stored on a blockchain.
 
@@ -159,7 +159,7 @@ Link to Timestamp Video:
 https://youtu.be/DSStSe8LOHo?t=425
 
 
-# Update Token Description
+## Update Token Description
 
 This step will update the Token description to use the JSON file you created in the "Upload Art to EasyAsset" section.
 
@@ -182,7 +182,7 @@ Link to Timestamp Video:
 https://youtu.be/DSStSe8LOHo?t=669
 
 
-# Increase Supply
+## Increase Supply
 
 If you have not locked the Token supply, you can issue more tokens. For example, you would want to do this if you created only 1 Token to start but wanted the supply to be 100.
 
@@ -199,7 +199,7 @@ To get to 100, in our case, you would enter 99.
 Select and click "Issue Supply"
 
 
-# Lock Supply
+## Lock Supply
 
 Once you are sure of the number to Token you want available, you will lock the supply. Doing this will create a limited number.
 
@@ -218,7 +218,7 @@ Link to Timestamp Video:
 https://youtu.be/DSStSe8LOHo?t=859
 
 
-# Submit Directories
+## Submit Directories
 
 Many creators will create cards hoping that they will be accepted to the Fake Rare Directory or the Dank Directory. If you are one of these, you will want to ensure your media assets are in the correct format for approval. By making one asset, you can submit to Fake Rares, and if not accepted, then try and see if Dank will accept.
 
@@ -235,11 +235,11 @@ NFT Media Asset:
 Your ASSET IMAGE can be a varying size if needed, 800×1120, 600×840, etc. Or MP4 via your JSON file that you created with EasyAsset
 
 
-# Fake Rares
+## Fake Rares
 
 Directory is closed for submission at the moment.
 
 
-# Dank
+## Dank
 
 You will need to burn a DANKMEMECASH card to be able to submit it to the Dank Directory. At the moment, this cost about USD 123 from the cheapest Dispenser. However, if you ask around, you might be able to get one for free. If not, just factor this as a promotional cost to have your work listed on the directory.
