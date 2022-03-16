@@ -24,7 +24,7 @@ Copy and securely store your 12-word passphrase. Do not share or store this anyw
 
 **Step 3:**
 
-Transfer BTC into this account. You will need to send BTC to your newly created wallet. Click the QR code icon to see your wallet address and select "View Address". This will open a dialogue box, select “Copy” and then send BTC to this address from an on-ramp. For example using, Coinbase, or you can go to a dex and trade eth for BTC, for instance using [https://dex-trade.com](https://dex-trade.com/) .  You could start with $50 worth of BTC.
+Transfer BTC into this account. You will need to send BTC to your newly created wallet. Click the QR code icon to see your wallet address and select "View Address". This will open a dialogue box, select “Copy” and then send BTC to this address from an on-ramp. For example using, Coinbase, or you can go to a dex and trade eth for BTC, for instance using [https://dex-trade.com](https://dex-trade.com/) .  You could start with 0 worth of BTC.
 
 All transactions on CP have a small BTC tx fee (like eth gas).
 
@@ -47,11 +47,11 @@ It will cost 0.5 XCP for your first Token, and I would recommend getting 2 XPC t
 
 **Step 1:**
 
-> Click on a dispenser link from [https://robotlovecoffee.io/xcp](https://robotlovecoffee.io/xcp)
+Click on a dispenser link from [https://robotlovecoffee.io/xcp](https://robotlovecoffee.io/xcp)
 
 **Step 2:**
 
-> Send BTC to the Dispenser address for the price displayed or multiples of the price for more.
+Send BTC to the Dispenser address for the price displayed or multiples of the price for more.
 
 **For Example:**
 
